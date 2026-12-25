@@ -1,34 +1,64 @@
-![logo](https://github.com/Aditya7594/Aditya7594/blob/main/prol.png)
-<h1 align="center">Hi 👋, I'm Aditya Nayak</h1>
-<h3 align="center">A passionate frontend And backend developer from India</h3>
+<p align="center"><img src="assets/banner.svg" alt="Aditya Nayak, Full-Stack Developer" width="100%"></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aditya7594&label=Profile%20views&color=0e75b6&style=flat" alt="aditya7594" /> </p>
+I build web apps, mobile apps and bots, from the interface to the API and database. I care about clean UI and about shipping things that work. I also run Qbokk, a solo web design and development agency.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aditya7594" alt="aditya7594" /></a> </p>
+## Stack
 
-- 🔭 I’m currently working on [Anime Soundboard](https://github.com/Aditya7594/Anime-Soundboard)
+**Frontend**
 
-- 🌱 I’m currently learning **Java , javascript ,html,css**
+<img src="https://img.shields.io/badge/TypeScript-111318?style=for-the-badge&logo=typescript&logoColor=8b9cff" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-111318?style=for-the-badge&logo=react&logoColor=8b9cff" alt="React">
+<img src="https://img.shields.io/badge/Next.js-111318?style=for-the-badge&logo=nextdotjs&logoColor=8b9cff" alt="Next.js">
+<img src="https://img.shields.io/badge/Tailwind_CSS-111318?style=for-the-badge&logo=tailwindcss&logoColor=8b9cff" alt="Tailwind CSS">
 
-- 👯 I’m looking to collaborate on [Anime Soundboard](https://github.com/Aditya7594/Anime-Soundboard)
+**Backend and data**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Aditya7594](https://github.com/Aditya7594)
+<img src="https://img.shields.io/badge/Python-111318?style=for-the-badge&logo=python&logoColor=8b9cff" alt="Python">
+<img src="https://img.shields.io/badge/NestJS-111318?style=for-the-badge&logo=nestjs&logoColor=8b9cff" alt="NestJS">
+<img src="https://img.shields.io/badge/PostgreSQL-111318?style=for-the-badge&logo=postgresql&logoColor=8b9cff" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Prisma-111318?style=for-the-badge&logo=prisma&logoColor=8b9cff" alt="Prisma">
+<img src="https://img.shields.io/badge/MongoDB-111318?style=for-the-badge&logo=mongodb&logoColor=8b9cff" alt="MongoDB">
 
-- 📫 How to reach me **adityanayak9739@gmail.com**
+**Mobile**
 
-- ⚡ Fun fact **I love to learn**
+<img src="https://img.shields.io/badge/Flutter-111318?style=for-the-badge&logo=flutter&logoColor=8b9cff" alt="Flutter">
+<img src="https://img.shields.io/badge/Kotlin-111318?style=for-the-badge&logo=kotlin&logoColor=8b9cff" alt="Kotlin">
+<img src="https://img.shields.io/badge/Java-111318?style=for-the-badge&logo=openjdk&logoColor=8b9cff" alt="Java">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/aditya-nayak-5a549b341/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/aditya-nayak-5a549b341/" height="30" width="40" /></a>
-<a href="https://instagram.com/aditya_7594" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aditya_7594" height="30" width="40" /></a>
+## Featured work
+
+### [mettā muse: Product Listing Page](https://github.com/Aditya7594/Appscrip-task-AdityaNayak)
+Server-rendered e-commerce listing page with its own REST API, built from a Figma design.<br>
+`Next.js` `NestJS` `Prisma` `PostgreSQL` · [Live demo](https://appscrip-task-adityanayak.netlify.app)
+
+### [Portfolio v2](https://github.com/Aditya7594/PortFoliov2)
+Portfolio site built around an interactive Android phone simulation.<br>
+`Next.js` `TypeScript` `Tailwind CSS` · [Live demo](https://aditya7594.github.io/PortFoliov2/)
+
+### [AI Music Player](https://github.com/Aditya7594/Ai-Music-Player)
+Android music player with a Gemini chat assistant.<br>
+`Kotlin` `Firebase` `Gemini`
+
+### [Telegram Minigames Bot](https://github.com/Aditya7594/Minigames)
+Games and an in-chat economy for Telegram groups.<br>
+`Python` `MongoDB`
+
+### More
+
+[Student Attendance](https://github.com/Aditya7594/student_attendance_app) · [Anime Soundboard](https://github.com/Aditya7594/anime-soundboard) · [Astrology UI prototype](https://github.com/Aditya7594/Figma-app-Astrology) · [Dental flyer](https://github.com/Aditya7594/dental-flayer)
+
+## GitHub
+
+<p align="center"><img src="assets/languages.svg" alt="Language breakdown" width="100%"></p>
+
+## Contact
+
+<p>
+<a href="https://linkedin.com/in/aditya-nayak-ux"><img src="https://img.shields.io/badge/LinkedIn-111318?style=for-the-badge&logoColor=8b9cff" alt="LinkedIn"></a>
+<a href="mailto:adityanayak9739@gmail.com"><img src="https://img.shields.io/badge/Email-111318?style=for-the-badge&logo=gmail&logoColor=8b9cff" alt="Email"></a>
+<a href="https://instagram.com/aditya_7594"><img src="https://img.shields.io/badge/Instagram-111318?style=for-the-badge&logo=instagram&logoColor=8b9cff" alt="Instagram"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=aditya7594&show_icons=true&locale=en&layout=compact" alt="aditya7594" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=aditya7594&show_icons=true&locale=en" alt="aditya7594" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=aditya7594&" alt="aditya7594" /></p>
+<p align="center"><sub>Open to interesting projects and collaboration.</sub></p>
