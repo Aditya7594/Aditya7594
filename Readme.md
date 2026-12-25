@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Aditya Nayak, Full-Stack Developer" width="100%"></p>
+<p align="center"><img src="assets/banner-v2.svg" alt="Aditya Nayak, Full-Stack Developer" width="100%"></p>
 
 I build web apps, mobile apps and bots, from the interface to the API and database. I care about clean UI and about shipping things that work. I also run Qbokk, a solo web design and development agency.
 
