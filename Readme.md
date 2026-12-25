@@ -2,7 +2,7 @@
 
 # Hi, I'm Aditya 👋
 
-Full stack developer from Bengaluru. I build websites, apps and bots, and run [Qbokk](https://qbokk.com), a solo web design and development agency.
+Full stack developer from Bengaluru. I build websites, apps and bots, and run Qbokk, a solo web design and development agency.
 
 ## Projects
 
